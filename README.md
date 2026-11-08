@@ -1,20 +1,43 @@
-# Olá! Eu sou o João 👋
+# Olá, eu sou o João 👋
 
-Desenvolvedor Web focado em criar aplicações modernas, escaláveis e de alta performance. Atualmente focado no ecossistema JavaScript/TypeScript, construindo soluções completas com Next.js, React, Node.js e Supabase.
+Cursando **Análise e Desenvolvimento de Sistemas** (início em 2026) e programador autodidata há alguns anos.
+Busco **estágio ou vaga júnior em desenvolvimento** em Florianópolis (SC).
 
----
-
-### 🚀 Sobre Mim
-- 💻 Atualmente desenvolvendo aplicações SaaS robustas e plataformas interativas.
-- 🎨 Foco em design premium, experiência do usuário (UX) e performance.
-- ⚡ Buscando sempre as melhores práticas de banco de dados (PostgreSQL/Supabase) e arquitetura de software.
+- 💻 Full stack com **TypeScript**: Next.js, React, Node.js e PostgreSQL (Supabase)
+- 🤖 **Python com IA**: Google Gemini, RAG com LangChain e FAISS, Streamlit
+- 🛠️ Uso IA no dia a dia para programar, revisar código e escrever testes
 
 ---
 
-### 🛠️ Tecnologias & Ferramentas
+### 🚀 Projeto em produção
+
+**Plataforma de classificados** (código privado), feita com Next.js 16, React 19, TypeScript, Tailwind e Supabase:
+
+- regras de acesso no próprio banco (RLS, gatilhos e funções SQL) e dados pessoais separados dos públicos;
+- pagamento por PIX com confirmação automática por webhook;
+- envio de fotos e vídeos para o Cloudflare R2;
+- SEO: páginas por cidade e bairro, sitemaps e dados estruturados;
+- página inicial carregando em cerca de 1 segundo no 4G;
+- testes automatizados (Playwright) rodando no GitHub Actions a cada deploy.
+
+### 🤖 Projetos com IA
+
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [Tutor AI](https://github.com/demorojao/tutor_dev) | Estuda uma documentação (site ou PDFs) e responde às suas dúvidas com base nela (RAG) | Python, LangChain, FAISS, Gemini, Streamlit |
+| [Text-to-SQL Seguro](https://github.com/demorojao/gerador_sql) | Transforma perguntas em SQL com três camadas de proteção contra prompt injection | Python, Gemini, SQLite, Streamlit |
+| [Feedback Analyzer](https://github.com/demorojao/Feedback_analyzer) | Classifica feedbacks de clientes por sentimento e categoria e monta um dashboard | Python, Gemini, Pandas, Plotly, Streamlit |
+
+---
+
+### 🛠️ Tecnologias
 
 <table>
   <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
+      <br>TypeScript
+    </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" />
       <br>Next.js
@@ -24,40 +47,34 @@ Desenvolvedor Web focado em criar aplicações modernas, escaláveis e de alta p
       <br>React
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
-      <br>TypeScript
+      <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
+      <br>Node.js
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="TailwindCSS" />
+      <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind" />
       <br>Tailwind
     </td>
+  </tr>
+  <tr>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase" />
       <br>Supabase
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
-      <br>Postgres
+      <br>PostgreSQL
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
-      <br>Node.js
+      <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
+      <br>Python
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
       <br>Git
     </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions" />
+      <br>Actions
+    </td>
   </tr>
 </table>
-
----
-
-### 📊 Estatísticas do GitHub
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=demorojao&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Estatísticas do GitHub" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=demorojao&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Linguagens mais usadas" height="150" />
-</p>
-
----
-
