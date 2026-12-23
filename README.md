@@ -43,7 +43,20 @@ Busco transformar experimentos em sistemas confiáveis, auditáveis e bem docume
 - 🧪 Evals e testes de comportamento para agentes antes de qualquer uso real
 - 🐍 Python e SQL aplicados a automações locais e auditáveis
 
+## Princípios de segurança
+
+> **Menor privilégio:** o agente só acessa a ferramenta necessária, pelo tempo necessário.  
+> **Credenciais fora do modelo:** segredos ficam no cofre, nunca no prompt.  
+> **Humano no circuito:** ações sensíveis pedem aprovação antes de executar.  
+> **Tudo auditável:** logs e evals registram o que foi feito e por quê.
+
 ## Contato
 
 📍 Florianópolis/SC  
 💼 [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-vitor-joukoski-916404206/)
+
+<div align="center">
+
+*Construindo em público, um projeto seguro por vez.* 🛡️
+
+</div>
