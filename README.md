@@ -1,80 +1,28 @@
-# Olá, eu sou o João 👋
+# João Vitor Joukoski da Cruz
 
-Cursando **Análise e Desenvolvimento de Sistemas** (início em 2026) e programador autodidata há alguns anos.
-Busco **estágio ou vaga júnior em desenvolvimento** em Florianópolis (SC).
+**Desenvolvedor Júnior em formação | AI Agent Security & Architecture**
 
-- 💻 Full stack com **TypeScript**: Next.js, React, Node.js e PostgreSQL (Supabase)
-- 🤖 **Python com IA**: Google Gemini, RAG com LangChain e FAISS, Streamlit
-- 🛠️ Uso IA no dia a dia para programar, revisar código e escrever testes
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![APIs](https://img.shields.io/badge/APIs-111827?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
 
----
+## Sobre
 
-### 🚀 Projeto em produção
+Desenvolvedor júnior em formação, com foco em segurança e arquitetura de agentes de IA.  
+Estudo e construo projetos com guardrails, evals e controles para o uso seguro de ferramentas.  
+Busco transformar experimentos em sistemas confiáveis, auditáveis e bem documentados.
 
-**Plataforma de classificados** (código privado), feita com Next.js 16, React 19, TypeScript, Tailwind e Supabase:
+## Stack
 
-- regras de acesso no próprio banco (RLS, gatilhos e funções SQL) e dados pessoais separados dos públicos;
-- pagamento por PIX com confirmação automática por webhook;
-- envio de fotos e vídeos para o Cloudflare R2;
-- SEO: páginas por cidade e bairro, sitemaps e dados estruturados;
-- página inicial carregando em cerca de 1 segundo no 4G;
-- testes automatizados (Playwright) rodando no GitHub Actions a cada deploy.
+`Python` · `SQL` · `APIs` · `MCP` · `guardrails` · `evals`
 
-### 🤖 Projetos com IA
+## Projetos em destaque
 
-| Projeto | O que faz | Tecnologias |
-|---|---|---|
-| [Tutor AI](https://github.com/demorojao/tutor_dev) | Estuda uma documentação (site ou PDFs) e responde às suas dúvidas com base nela (RAG) | Python, LangChain, FAISS, Gemini, Streamlit |
-| [Text-to-SQL Seguro](https://github.com/demorojao/gerador_sql) | Transforma perguntas em SQL com três camadas de proteção contra prompt injection | Python, Gemini, SQLite, Streamlit |
-| [Feedback Analyzer](https://github.com/demorojao/Feedback_analyzer) | Classifica feedbacks de clientes por sentimento e categoria e monta um dashboard | Python, Gemini, Pandas, Plotly, Streamlit |
+- **[Bancada de Agentes](https://github.com/demorojao/bancada-agentes)** — ambiente local em Python para testar agentes de IA com guardrails, evals e auditoria.
+- **[Cofre de Agentes](https://github.com/demorojao/cofre-agentes)** — política de permissão por ferramenta e guardrails que barram ações perigosas antes da execução, sem expor credenciais ao modelo.
+- **[ZapProof](https://github.com/demorojao/zapproof)** — extrai pedidos de conversas do WhatsApp para uma planilha, com revisão humana antes da confirmação.
+- **[Central de Operações de Agentes](https://github.com/demorojao/central-operacoes-agentes)** — painel local de operações para agentes: tarefas, aprovações, logs, custos e evals.
+- **MCP Seguro** — em desenvolvimento local; ainda não publicado.
 
----
+## Contato
 
-### 🛠️ Tecnologias
-
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
-      <br>TypeScript
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" />
-      <br>Next.js
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
-      <br>React
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
-      <br>Node.js
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind" />
-      <br>Tailwind
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase" />
-      <br>Supabase
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
-      <br>PostgreSQL
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
-      <br>Python
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-      <br>Git
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions" />
-      <br>Actions
-    </td>
-  </tr>
-</table>
+📍 Florianópolis/SC  
+💼 [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-vitor-joukoski-916404206/)
