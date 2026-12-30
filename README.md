@@ -20,7 +20,7 @@ Como funciona, sem desenho bonito: a página chama um proxy na Cloudflare (a cha
 - [zapproof](https://github.com/demorojao/zapproof) — recibo verificável de venda feita por agente no WhatsApp
 - [memoria-segura-agente](https://github.com/demorojao/memoria-segura-agente) — memória de agente com isolamento por cliente e prazo de validade
 - [balcao-atendimento](https://github.com/demorojao/balcao-atendimento) — central de atendimento/vendas no WhatsApp com follow-up e fila humana
-- [mutirao](https://github.com/demorojao/mutirao) — app do bem do bairro em React + Node/TypeScript: registrar ação boa, placar de bairros, API com validação e rate limit. Dados em memória por enquanto, sem login ainda
+- [mutirao](https://github.com/demorojao/mutirao) — app do bem do bairro em React + Node/TypeScript: registrar ação boa, placar de bairros, API com validação e rate limit. Dados em memória por enquanto, sem login ainda - [preview](https://demorojao.github.io/mutirao/)
 - [case-marketplace-producao](https://github.com/demorojao/case-marketplace-producao) — case de um marketplace meu que tá no ar com usuário real, escala pequena
 
 ## O que eu sei usar
